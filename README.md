@@ -1,19 +1,12 @@
 AURA OS: Terrain Edition
 
-<div align="center">https://img.shields.io/badge/AURA-OS-9cf?style=for-the-badge&logo=openstack&logoColor=white
-https://img.shields.io/badge/Version-2.0.0-blue?style=for-the-badge
-https://img.shields.io/badge/License-Apache%202.0-green?style=for-the-badge
-https://img.shields.io/badge/Platform-ARM%2FRISC--V%2Fx86-orange?style=for-the-badge
+<div 
 
 The World's First Environment-Adaptive Mobile Operating System
 
 One OS for Every Terrain, Every Condition, Every Challenge
 
-https://github.com/aura-os/terrain-edition/actions/workflows/build.yml/badge.svg
-https://sonarcloud.io/api/project_badges/measure?project=aura-os_terrain-edition&metric=security_rating
-https://img.shields.io/badge/docs-whitepaper-brightgreen?style=flat-square
-https://img.shields.io/discord/123456789?label=Discord&logo=discord&style=flat-square
-https://img.shields.io/matrix/aura-os:matrix.org?label=Matrix&logo=matrix&style=flat-square
+
 
 </div>🌍 Why AURA OS?
 
